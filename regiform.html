@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Session</title>
+</head>
+<body>
+    <div>
+    <h2>Family Session</h2>
+    <p>Thank you for taking the time to fill out this form.Your answers will help me in making this the best possible experience for you and your family!</p>
+    </div>
+
+    <form action="/action.php" method="post">
+        <!--NAme-->
+
+       <legend>Name <span style="color:red">*</span></legend>
+    
+       <input type="text" placeholder="Enter first name">
+       <input type="text" placeholder="Enter last name">
+       <br><br>
+
+       <!--Email-->
+       <legend>Email <span style="color:red">*</span></legend>
+    <input id="email" name="email" type="email" required />
+    <br>example@gmail.com
+    <br /><br />
+
+    <!--Address-->
+    <legend>Address</legend>
+     <input id="Address1" name="address1" type="text" placeholder="Address1"required>
+     <br><br>
+    
+      <input id="Address2" name="address2" type="text"placeholder="Address2"required><br><br>
+
+       <input id="City" name="City" type="text"placeholder="City"required>
+        <input id="State/Province" name="state/Province" type="text"placeholder="State/Province"required><br><br>
+        
+        <!--Country-->
+         <input id="zip" name="zip" type="code"placeholder="Zip code"required>
+         <select id="country" name="country" >
+             <option value="Bangladesh">Bangladesh</option>
+              <option value="China">China</option>
+               <option value="India">India</option>
+                <option value="Iran">Iran</option>
+                 <option value="Nepal">Nepal</option>
+                  <option value="Pakistan">Pakistan</option>
+
+         </select><br><br>
+
+         <!--Phone Number-->
+         <legend>Phone Number <span style="color:red">*</span></legend>
+         <input id="area code" name="area code" type="digit" placeholder="Area code">
+          <input id="phn number" name="phn number" type="digit"placeholder="Phone Number"><br><br>
+         
+          <!--type of session-->
+          <legend >Type of session <span style="color:red">*</legend>
+            <lebel for="id1">
+                <input type="checkbox"value="Newborn session" name="session" id="id1">Newborn Session 
+            </lebel><br>
+             <lebel for="id2">
+                <input type="checkbox"value="Senior session" name="session" id="id2">Senior session
+            </lebel><br>
+             <lebel for="id3">
+                <input type="checkbox"value="Engagement or Couple Session " name="session" id="id3">Engagement or Couple Session 
+            </lebel> <br>
+             <lebel for="id4">
+                <input type="checkbox"value="family session" name="session" id="id4">Family Session 
+            </lebel><br>
+             <lebel for="id5">
+                <input type="checkbox"value="Maternity session" name="session" id="id5">Maternity Session 
+            </lebel><br>
+             <lebel for="id6">
+                <input type="checkbox"value="Others" name="session" id="id6">Others
+            </lebel><br><br>
+         <!--Date and time-->
+            <legend>Preferred Session Date and Time</legend>
+            <input type="text" placeholder="Month">
+            <input type="text" placeholder="Day">
+            <input type="text" placeholder="Year">
+            <input type="digit" placeholder="Hour">
+            <input type="digit" placeholder="Minutes">
+            <select >
+                <option value="AM"> AM</option>
+                <option value="PM">PM</option>
+
+            </select><br> <br>
+
+            <!--comments-->
+          <legend>I would love to get know you and your family a better!Please tell me a little bit about Yourselves! <span style="color:red"></span></legend>
+            <textarea rows="7" cols="50"></textarea>
+
+            <br><br>
+
+            <legend>How many people are going to be photographed during your session? <span style="color:red">**</span></legend>
+            <input type="digit" placeholder="ex 23"><br><br>
+
+            <legend>Do you have any young chindren involved in the shoot? If so,please tell me about then!What books,movies,songs,cartoon characters,or toys are your children's Favorites?Are there any special need/personalitu characteristics that I should know about? <span style="color:red">**</span></legend>
+             <textarea rows="7" cols="50"></textarea>
+
+             <br><br>
+             <legend>Please list the names ,ages and relationships to you of everyone(including extended family if applicable)involved in the session.<span style="color:red">**</span></legend>
+             <textarea rows="7" cols="50"></textarea>
+             <br><br>
+            
+             <!--Location-->
+             <legend>Location <span style="color:red">**</legend>
+                  <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1">I'd like the photographer to give me suggestions
+            </lebel><br>
+              <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">I;d like the photographer to choose
+            </lebel><br>
+              <lebel for="id3">
+                <input type="checkbox"value="text" name="location" id="id3">I have a preferred location (please give the address and a brief description below)
+            </lebel><br>
+              <lebel for="id4">
+                <input type="checkbox"value="text" name="location" id="id4">Others
+            </lebel><br>
+            <br><br>
+
+
+          <!--interested location-->
+            <legend>Types of locations you are interested in:(select all that apply)<span style="color:red">**</legend>
+                 <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1"> Nature Parks
+            </lebel><br>
+             <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2"> Nature tall grass
+            </lebel><br>
+             <lebel for="id3">
+                <input type="checkbox"value="text" name="location" id="id3"> Rustic Buildings
+            </lebel><br>
+             <lebel for="id4">
+                <input type="checkbox"value="text" name="location" id="id4"> Urban City
+            </lebel><br>
+            
+             <lebel for="id5">
+                <input type="checkbox"value="text" name="location" id="id5"> Others
+            </lebel><br><br>
+
+            <!--comments-->
+            <legend>Do you tend to favor more traditional shots with everyone posed and looking at the camera.or more interactive images?<span style="color:red">**</legend>
+                <textarea rows="7" cols="50"></textarea>
+             
+                <!--Checkbox-->
+                <legend>Of the following which are the most important images you would like captured during your session?(Please select all that apply)<span style="color:red">**</legend>
+            </lebel><br>
+                 <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id2">  Individuals
+            </lebel><br>
+             <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">  Wholw Family
+            </lebel><br>
+             <lebel for="id3">
+                <input type="checkbox"value="text" name="location" id="id3">  Sibling Group
+            </lebel><br>
+            <lebel for="id4">
+                <input type="checkbox"value="text" name="location" id="id4">  Others
+            </lebel><br><br>
+
+            <!--checkbox-yes,no-->
+            <legend>Would you like suggestions on what to wear?<span style="color:red">**</legend></legend>
+            <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1">  Yes
+            </lebel><br>
+             <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">  No
+            </lebel><br><br>
+
+          <!--checkbox-->
+            <legend>Of the followinf which do you prefer?
+                <span style="color:red">**</legend>
+                <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1">  Color Photos
+                 </lebel><br>
+                   <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">  Black and White Photos
+                 </lebel><br>
+                   <lebel for="id3">
+                <input type="checkbox"value="text" name="location" id="id3">  Mixture of Both
+                 </lebel><br>
+                   <lebel for="id4">
+                <input type="checkbox"value="text" name="location" id="id4">  Majority Color with a few Black and White
+                 </lebel><br>
+                   <lebel for="id5">
+                <input type="checkbox"value="text" name="location" id="id5">  Others
+                 </lebel><br><br>
+
+
+                  <!--comments-boxes-->
+
+                 <legend>If you have looked on Facebook or on my website gallery,are there any specific images that you are particulary drawn to or would like to try in your session?</legend>
+             <textarea rows="5" cols="50"></textarea>
+             <br><br>
+
+             <legend>Is there any special look you would like to create for your session?</legend>
+             <textarea rows="5" cols="50"></textarea>
+             <br><br>
+
+             <legend>Is there anything else you would like to share or you think would be helpful for me to know before your session?</legend>
+              <textarea rows="5" cols="50"></textarea>
+             <br><br>
+
+        <!--MAggie ruth Photography-->
+        <legend>How did you hear about Maggie Ruth Photography?
+             <span style="color:red">**
+        </legend>
+       <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1">  Friend/Relative
+            </lebel><br>
+
+             <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">  Facebook
+            </lebel><br>
+
+            <lebel for="id3">
+                <input type="checkbox"value="text" name="location" id="id3">  Internet Search
+            </lebel><br>
+
+             <lebel for="id4">
+                <input type="checkbox"value="text" name="location" id="id4">  Display/Advertisement
+            </lebel><br>
+
+            <lebel for="id5">
+                <input type="checkbox"value="text" name="location" id="id5">  If you were referred,who can i thank?(please name in "others")
+            </lebel><br>
+
+             <lebel for="id6">
+                <input type="checkbox"value="text" name="location" id="id6">  Others
+            </lebel><br><br>
+
+            <!--Professional photographer-->
+            <legend>Have you ever worked with a professional photographer?<span style="color:red">**</legend></legend>
+            <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1">  Yes
+            </lebel><br>
+             <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">  No
+            </lebel><br><br>
+
+
+            <!--comments-box-->
+            <legend>Do you have any questions for me?</legend>
+             <textarea rows="7" cols="50"></textarea>
+
+             <!--Terms and Conditions-->
+             <h1 align="center"><u>Terms and Conditions</u></h1> 
+             
+             <p>
+                Maggie Ruth Photography is not liable for any illness or injuries contracted during sessions and shoots.
+
+All edits and photos remain property of Maggie Ruth Photography to be used for advertisement purposes such as (but not limited to) Facebook, Instagram, private party messaging, business cards and brochures.
+
+No images taken by Maggie Ruth Photography will be edited in any way by client.
+
+Virtual signing of this questionnaire implies knowledge and consent to above stated terms and conditions.
+
+             </p>
+
+        <legend>Do you agree to the above terms and conditions?
+            <span style="color:red">**
+        </legend>
+        <lebel for="id1">
+                <input type="checkbox"value="text" name="location" id="id1">  Yes
+            </lebel><br>
+             <lebel for="id2">
+                <input type="checkbox"value="text" name="location" id="id2">  No
+            </lebel><br><br>
+
+
+            <legend>Please sign your full name.
+                 <span style="color:red">**</legend>
+                    <input type="text" placeholder="Signature">
+                    <br><br>
+
+                    <!--Date-->
+         <legend>Date
+             <span style="color:red">**
+         </legend>
+
+            
+            <input type="text" placeholder="Month">
+            <input type="text" placeholder="Day">
+            <input type="text" placeholder="Year">
+            <br><br>
+
+             <button type="submit" value="register">Submit</button>
+
+
+    </form>
+
+    
+</body>
+</html>
